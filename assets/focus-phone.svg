@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" role="img" aria-label="Research focus: urban climate and planning, GeoAI and machine learning, GIS and remote sensing, environmental research">
+  <defs>
+    <linearGradient id="cardBgPhone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+  </defs>
+
+  
+  <g transform="translate(0, 0)">
+    <rect width="288" height="158" rx="14" fill="url(#cardBgPhone)" stroke="#0F766E" stroke-opacity="0.55" stroke-width="1.2" />
+    <rect x="0" y="0" width="288" height="4" rx="2" fill="#2DD4BF" />
+    <circle cx="32" cy="36" r="12" fill="#0F766E" fill-opacity="0.35" />
+    <circle cx="32" cy="36" r="4.5" fill="#2DD4BF" />
+    <text x="20" y="76" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Urban Climate &amp; Planning</text>
+    <text x="20" y="104" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">Urban heat, greenery, and</text>
+    <text x="20" y="124" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">sustainable urban development.</text>
+  </g>
+
+  
+  <g transform="translate(312, 0)">
+    <rect width="288" height="158" rx="14" fill="url(#cardBgPhone)" stroke="#7C3AED" stroke-opacity="0.55" stroke-width="1.2" />
+    <rect x="0" y="0" width="288" height="4" rx="2" fill="#A78BFA" />
+    <circle cx="32" cy="36" r="12" fill="#5B21B6" fill-opacity="0.35" />
+    <polyline points="25,40 30,35 34,38 39,31" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="20" y="76" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">GeoAI &amp; Machine Learning</text>
+    <text x="20" y="104" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">Spatial modelling and analytics</text>
+    <text x="20" y="124" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">using Python and R.</text>
+  </g>
+
+  
+  <g transform="translate(0, 182)">
+    <rect width="288" height="158" rx="14" fill="url(#cardBgPhone)" stroke="#0284C7" stroke-opacity="0.55" stroke-width="1.2" />
+    <rect x="0" y="0" width="288" height="4" rx="2" fill="#38BDF8" />
+    <circle cx="32" cy="36" r="12" fill="#0284C7" fill-opacity="0.3" />
+    <rect x="27" y="31" width="10" height="10" rx="2" fill="none" stroke="#38BDF8" stroke-width="2" />
+    <text x="20" y="76" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">GIS &amp; Remote Sensing</text>
+    <text x="20" y="104" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">Earth observation and mapping</text>
+    <text x="20" y="124" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">in ArcGIS Pro &amp; Earth Engine.</text>
+  </g>
+
+  
+  <g transform="translate(312, 182)">
+    <rect width="288" height="158" rx="14" fill="url(#cardBgPhone)" stroke="#0D9488" stroke-opacity="0.55" stroke-width="1.2" />
+    <rect x="0" y="0" width="288" height="4" rx="2" fill="#5EEAD4" />
+    <circle cx="32" cy="36" r="12" fill="#0D9488" fill-opacity="0.3" />
+    <polygon points="32,29 39,41 25,41" fill="none" stroke="#5EEAD4" stroke-width="2" />
+    <text x="20" y="76" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Environmental Research</text>
+    <text x="20" y="104" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">Climate change impacts and</text>
+    <text x="20" y="124" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">quantitative spatial analysis.</text>
+  </g>
+</svg>
