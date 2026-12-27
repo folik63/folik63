@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://github.com/folik63/folik63.github.io"><img src="assets/banner.svg" alt="Fokhoruzzaman Folik: GeoAI, climate change, urban planning, and geospatial environmental research." width="100%"></a>
+  <a href="https://folik.me/"><img src="assets/banner.svg" alt="Fokhoruzzaman Folik: GeoAI, climate change, urban planning, and geospatial environmental research." width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/folik63/folik63.github.io"><img src="https://img.shields.io/badge/Website-0F766E?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Website"></a>
+  <a href="https://folik.me/"><img src="https://img.shields.io/badge/Website-0F766E?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Website"></a>
   <a href="https://scholar.google.com/citations?hl=en&amp;user=0jWfo8IAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-164E63?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" alt="Google Scholar"></a>
   <a href="https://orcid.org/0009-0008-5352-1295"><img src="https://img.shields.io/badge/ORCID-4D7C0F?style=for-the-badge&amp;logo=orcid&amp;logoColor=white" alt="ORCID"></a>
   <a href="https://www.linkedin.com/in/fokhoruzzaman-folik-223972317"><img src="https://img.shields.io/badge/LinkedIn-1E3A5F?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
@@ -48,7 +48,7 @@ Outside academics, I have served in student leadership, environmental, and chess
 
 - [**A multi-model geospatial framework for assessing urban vegetation, surface heat dynamics, and cooling priorities in Sylhet City Corporation, Bangladesh**](https://doi.org/10.1016/j.scs.2026.108199)<br>*Sustainable Cities and Society* 154, 108199 (2027) · Q1
 
-See updates on [Google Scholar](https://scholar.google.com/citations?hl=en&user=0jWfo8IAAAAJ), [ORCID](https://orcid.org/0009-0008-5352-1295), or [ResearchGate](https://www.researchgate.net/profile/Fokhoruzzaman-Folik).
+See updates on [Google Scholar](https://scholar.google.com/citations?hl=en&user=0jWfo8IAAAAJ) or [ORCID](https://orcid.org/0009-0008-5352-1295).
 
 <p align="center"><img src="assets/network.svg" alt="" width="100%"></p>
 
@@ -90,7 +90,7 @@ See updates on [Google Scholar](https://scholar.google.com/citations?hl=en&user=
 
 ## Interests
 
-Geography &amp; environmental books · Novels · Chess · Football · Cricket
+Geography &amp; environmental books · Novels · Chess · Football · Cricket · Newspaper reading
 
 <p align="center"><img src="assets/network.svg" alt="" width="100%"></p>
 
@@ -99,5 +99,5 @@ Geography &amp; environmental books · Novels · Chess · Football · Cricket
   <a href="mailto:fokhoruzzaman63@student.sust.edu">Email</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/fokhoruzzaman-folik-223972317">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://scholar.google.com/citations?hl=en&amp;user=0jWfo8IAAAAJ">Google Scholar</a> &nbsp;·&nbsp;
-  <a href="https://github.com/folik63/folik63.github.io">Website</a>
+  <a href="https://folik.me/">folik.me</a>
 </p>
