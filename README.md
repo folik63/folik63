@@ -6,7 +6,6 @@
   <a href="https://github.com/folik63/folik63.github.io"><img src="https://img.shields.io/badge/Website-0F766E?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Website"></a>
   <a href="https://scholar.google.com/citations?hl=en&amp;user=0jWfo8IAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-164E63?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" alt="Google Scholar"></a>
   <a href="https://orcid.org/0009-0008-5352-1295"><img src="https://img.shields.io/badge/ORCID-4D7C0F?style=for-the-badge&amp;logo=orcid&amp;logoColor=white" alt="ORCID"></a>
-  <a href="https://www.researchgate.net/profile/Fokhoruzzaman-Folik"><img src="https://img.shields.io/badge/ResearchGate-0D9488?style=for-the-badge&amp;logo=researchgate&amp;logoColor=white" alt="ResearchGate"></a>
   <a href="https://www.linkedin.com/in/fokhoruzzaman-folik-223972317"><img src="https://img.shields.io/badge/LinkedIn-1E3A5F?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:fokhoruzzaman63@student.sust.edu"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
 </p>
