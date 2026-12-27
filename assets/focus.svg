@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="Research focus: urban climate and planning, GeoAI and machine learning, GIS and remote sensing, environmental research">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+  </defs>
+
+  
+  <g transform="translate(0, 0)">
+    <rect width="282" height="170" rx="14" fill="url(#cardBg)" stroke="#0F766E" stroke-opacity="0.55" stroke-width="1.2" />
+    <rect x="0" y="0" width="282" height="4" rx="2" fill="#2DD4BF" />
+    <circle cx="34" cy="40" r="14" fill="#0F766E" fill-opacity="0.35" />
+    <circle cx="34" cy="40" r="5" fill="#2DD4BF" />
+    <text x="22" y="84" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700">Urban Climate &amp; Planning</text>
+    <text x="22" y="112" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">Urban heat, green cover,</text>
+    <text x="22" y="132" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">cooling priorities, and</text>
+    <text x="22" y="152" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">sustainable development.</text>
+  </g>
+
+  
+  <g transform="translate(306, 0)">
+    <rect width="282" height="170" rx="14" fill="url(#cardBg)" stroke="#7C3AED" stroke-opacity="0.55" stroke-width="1.2" />
+    <rect x="0" y="0" width="282" height="4" rx="2" fill="#A78BFA" />
+    <circle cx="34" cy="40" r="14" fill="#5B21B6" fill-opacity="0.35" />
+    <polyline points="26,45 31,39 36,42 42,34" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="22" y="84" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700">GeoAI &amp; Machine Learning</text>
+    <text x="22" y="112" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">Predictive spatial modelling</text>
+    <text x="22" y="132" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">and geospatial analytics</text>
+    <text x="22" y="152" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">using Python and R.</text>
+  </g>
+
+  
+  <g transform="translate(612, 0)">
+    <rect width="282" height="170" rx="14" fill="url(#cardBg)" stroke="#0284C7" stroke-opacity="0.55" stroke-width="1.2" />
+    <rect x="0" y="0" width="282" height="4" rx="2" fill="#38BDF8" />
+    <circle cx="34" cy="40" r="14" fill="#0284C7" fill-opacity="0.3" />
+    <rect x="28" y="34" width="12" height="12" rx="2" fill="none" stroke="#38BDF8" stroke-width="2" />
+    <text x="22" y="84" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700">GIS &amp; Remote Sensing</text>
+    <text x="22" y="112" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">Earth observation, spatial</text>
+    <text x="22" y="132" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">mapping, and workflows in</text>
+    <text x="22" y="152" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">ArcGIS Pro &amp; Earth Engine.</text>
+  </g>
+
+  
+  <g transform="translate(918, 0)">
+    <rect width="282" height="170" rx="14" fill="url(#cardBg)" stroke="#0D9488" stroke-opacity="0.55" stroke-width="1.2" />
+    <rect x="0" y="0" width="282" height="4" rx="2" fill="#5EEAD4" />
+    <circle cx="34" cy="40" r="14" fill="#0D9488" fill-opacity="0.3" />
+    <polygon points="34,32 42,46 26,46" fill="none" stroke="#5EEAD4" stroke-width="2" />
+    <text x="22" y="84" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700">Environmental Research</text>
+    <text x="22" y="112" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">Climate change impacts,</text>
+    <text x="22" y="132" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">urban environments, and</text>
+    <text x="22" y="152" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="13.5">quantitative data analysis.</text>
+  </g>
+</svg>
